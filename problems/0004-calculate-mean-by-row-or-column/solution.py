@@ -5,5 +5,5 @@ def calculate_matrix_mean(matrix: list[list[float]], mode: str) -> list[float]:
     axis= 0
     if mode == 'row':
         axis = 1
-    means = np.mean(a, axis=axis)
+    means = np.mean(a, axis)
     return means
