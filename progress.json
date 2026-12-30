@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:12:23.873Z",
+  "generated_at": "2026-12-30T06:45:44.461Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -100,6 +100,19 @@
       "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
       "first_solved_at": "2026-12-30T06:12:23.261Z",
       "last_pushed_at": "2026-12-30T06:12:23.261Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-30T06:45:43.913Z",
+      "last_pushed_at": "2026-12-30T06:45:43.913Z",
       "language": "python",
       "lines": 6
     }
