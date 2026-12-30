@@ -1,0 +1,6 @@
+import numpy as np
+def spread(values):
+    std = np.std(values)
+    # values: a list of numbers
+    # return how spread out they are (0 if all the same)
+    return std
